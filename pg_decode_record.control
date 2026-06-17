@@ -1,0 +1,5 @@
+# pg_decode_record extension
+comment = 'Hacky extension to extract SQL from WAL INSERT records'
+default_version = '0.0.1'
+module_pathname = '$libdir/pg_decode_record'
+relocatable = true
